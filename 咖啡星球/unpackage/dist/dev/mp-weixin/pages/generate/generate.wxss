@@ -1,0 +1,377 @@
+
+.page.data-v-53b419dc {
+		width: 100%;
+		height: 100vh;
+		overflow: hidden;
+		background-color: #F5EFE0;
+		display: flex;
+		flex-direction: column;
+}
+
+	/* 自定义导航栏 */
+.custom-navbar.data-v-53b419dc {
+		background-color: #F5EFE0;
+		flex-shrink: 0;
+}
+.navbar-content.data-v-53b419dc {
+		display: flex;
+		align-items: center;
+		justify-content: flex-end;
+		padding: 0 32rpx;
+		height: 100%;
+}
+.navbar-title.data-v-53b419dc {
+		font-size: 32rpx;
+		color: #6B4423;
+		font-weight: 500;
+		margin-right: 16rpx;
+}
+.navbar-icon.data-v-53b419dc {
+		width: 60rpx;
+		height: 60rpx;
+		border-radius: 50%;
+		background-color: #B8956A;
+}
+
+	/* 页面内容 */
+.content.data-v-53b419dc {
+		flex: 1;
+		overflow: hidden;
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		padding: 60rpx 48rpx 120rpx;
+}
+
+	/* 相机容器 */
+.camera-container.data-v-53b419dc {
+		position: relative;
+		width: 640rpx;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		transition: transform 1s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+	/* Phase 2: 相机退场动画 */
+.camera-container.camera-exit.data-v-53b419dc {
+		animation: cameraExit-53b419dc 1s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+}
+@keyframes cameraExit-53b419dc {
+0% {
+			transform: translateY(0);
+			opacity: 1;
+}
+100% {
+			transform: translateY(150%);
+			opacity: 0;
+}
+}
+
+	/* 相机主体 */
+.camera-body.data-v-53b419dc {
+		position: relative;
+		width: 640rpx;
+		height: 640rpx;
+}
+.camera-image.data-v-53b419dc {
+		width: 100%;
+		height: 100%;
+		display: block;
+}
+
+	/* 相机描述文字 */
+.camera-description.data-v-53b419dc {
+		margin-top: 40rpx;
+		padding: 0 32rpx;
+		text-align: center;
+}
+.desc-title.data-v-53b419dc {
+		font-size: 32rpx;
+		color: #B8956A;
+		font-weight: 500;
+		margin-bottom: 16rpx;
+}
+.desc-text.data-v-53b419dc {
+		font-size: 28rpx;
+		color: #6B4423;
+		line-height: 44rpx;
+}
+
+	/* 出纸口（物理位置 - 相机顶部中央） */
+.camera-slot.data-v-53b419dc {
+		position: absolute;
+		top: 0;
+		left: 50%;
+		transform: translateX(-50%);
+		width: 460rpx;
+		height: 0;
+		z-index: 10;
+}
+
+	/* 拍立得相纸卡片 */
+.polaroid-card.data-v-53b419dc {
+		position: absolute;
+		bottom: 0;
+		left: 50%;
+		transform: translateX(-50%);
+		width: 460rpx;
+		height: 580rpx;
+		background-color: #FFFFFF;
+		border-radius: 16rpx;
+		box-shadow: 0 16rpx 48rpx rgba(107, 68, 35, 0.25);
+		overflow: hidden;
+		opacity: 0;
+}
+.card-background.data-v-53b419dc {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		z-index: 0;
+}
+
+	/* Phase 1: 相纸吐出动画（3.2秒） */
+.polaroid-card.card-eject.data-v-53b419dc {
+		animation: cardEject-53b419dc 3.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+@keyframes cardEject-53b419dc {
+0% {
+			transform: translateX(-50%) translateY(0);
+			opacity: 0;
+}
+10% {
+			opacity: 1;
+}
+100% {
+			transform: translateX(-50%) translateY(-609rpx);
+			opacity: 1;
+}
+}
+
+	/* Phase 3: 卡片定格到屏幕中央 */
+.polaroid-card.card-center.data-v-53b419dc {
+		position: fixed;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%) !important;
+		animation: cardCenter-53b419dc 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+		z-index: 100;
+}
+@keyframes cardCenter-53b419dc {
+0% {
+			transform: translate(-50%, -80%);
+			opacity: 1;
+}
+100% {
+			transform: translate(-50%, -50%);
+			opacity: 1;
+}
+}
+
+	/* 卡片内容 */
+.card-content.data-v-53b419dc {
+		position: relative;
+		width: 100%;
+		height: 100%;
+		padding: 32rpx;
+		z-index: 1;
+		display: flex;
+		flex-direction: column;
+}
+
+	/* 卡片顶部 */
+.card-header.data-v-53b419dc {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		margin-bottom: 24rpx;
+}
+.card-brand.data-v-53b419dc {
+		font-size: 22rpx;
+		color: #6B4423;
+		font-weight: 600;
+		letter-spacing: 1rpx;
+}
+.card-id.data-v-53b419dc {
+		font-size: 22rpx;
+		color: #B8956A;
+		font-weight: 500;
+}
+
+	/* 插画区 */
+.card-illustration.data-v-53b419dc {
+		width: 100%;
+		height: 240rpx;
+		background-color: #FFF8E7;
+		border-radius: 12rpx;
+		margin-bottom: 24rpx;
+		overflow: hidden;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+}
+.illustration-image.data-v-53b419dc {
+		width: 100%;
+		height: 100%;
+}
+
+	/* 答案区 */
+.card-answer.data-v-53b419dc {
+		margin-bottom: 20rpx;
+}
+.answer-title.data-v-53b419dc {
+		font-size: 24rpx;
+		color: #B8956A;
+		font-weight: 500;
+		margin-bottom: 8rpx;
+}
+.answer-text.data-v-53b419dc {
+		font-size: 22rpx;
+		color: #6B4423;
+		line-height: 36rpx;
+		display: block;
+}
+
+	/* 愿望区 */
+.card-wish.data-v-53b419dc {
+		margin-bottom: 24rpx;
+}
+.wish-label.data-v-53b419dc {
+		font-size: 24rpx;
+		color: #B8956A;
+		font-weight: 500;
+		margin-bottom: 8rpx;
+}
+.wish-text.data-v-53b419dc {
+		font-size: 22rpx;
+		color: #6B4423;
+		line-height: 36rpx;
+		font-style: italic;
+		display: block;
+}
+
+	/* 底部认证 */
+.card-footer.data-v-53b419dc {
+		display: flex;
+		align-items: center;
+		gap: 16rpx;
+		margin-top: auto;
+		padding-top: 20rpx;
+		border-top: 1rpx solid #E8D4B8;
+}
+.user-avatar.data-v-53b419dc {
+		width: 48rpx;
+		height: 48rpx;
+		border-radius: 50%;
+		background-color: #B8956A;
+}
+.user-info.data-v-53b419dc {
+		display: flex;
+		flex-direction: column;
+		gap: 4rpx;
+}
+.user-name.data-v-53b419dc {
+		font-size: 22rpx;
+		color: #6B4423;
+		font-weight: 500;
+}
+.user-zodiac.data-v-53b419dc {
+		font-size: 20rpx;
+		color: #B8956A;
+}
+
+	/* 操作按钮面板 */
+.action-panel.data-v-53b419dc {
+		position: fixed;
+		bottom: 80rpx;
+		left: 48rpx;
+		right: 48rpx;
+		opacity: 0;
+		transform: translateY(40rpx);
+		transition: all 0.6s ease;
+		z-index: 101;
+}
+
+	/* Phase 3: 按钮面板淡入 */
+.action-panel.panel-show.data-v-53b419dc {
+		opacity: 1;
+		transform: translateY(0);
+}
+.action-buttons.data-v-53b419dc {
+		display: flex;
+		gap: 24rpx;
+		margin-bottom: 24rpx;
+}
+.action-button.data-v-53b419dc {
+		flex: 1;
+		height: 88rpx;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border-radius: 44rpx;
+		box-shadow: 0 4rpx 16rpx rgba(107, 68, 35, 0.15);
+}
+.action-button.secondary.data-v-53b419dc {
+		background-color: #FFFFFF;
+		border: 4rpx solid #B8956A;
+}
+.button-icon.data-v-53b419dc {
+		width: 40rpx;
+		height: 40rpx;
+		margin-right: 12rpx;
+		border-radius: 50%;
+}
+.button-icon.download.data-v-53b419dc {
+		background-color: #B8956A;
+}
+.button-icon.share.data-v-53b419dc {
+		background-color: #E8B86D;
+}
+.button-icon.coffee.data-v-53b419dc {
+		background-color: #FFFFFF;
+}
+.button-text.data-v-53b419dc {
+		font-size: 28rpx;
+		color: #6B4423;
+		font-weight: 500;
+}
+
+	/* 主按钮 */
+.primary-button.data-v-53b419dc {
+		width: 100%;
+		height: 96rpx;
+		background-color: #B8956A;
+		border-radius: 48rpx;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		box-shadow: 0 8rpx 24rpx rgba(184, 149, 106, 0.3);
+}
+.primary-button .button-text.data-v-53b419dc {
+		color: #FFFFFF;
+}
+
+	/* 生成按钮（初始状态） */
+.generate-button.data-v-53b419dc {
+		position: fixed;
+		bottom: 80rpx;
+		left: 48rpx;
+		right: 48rpx;
+		height: 96rpx;
+		background-color: #B8956A;
+		border-radius: 48rpx;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		box-shadow: 0 8rpx 24rpx rgba(184, 149, 106, 0.3);
+		z-index: 10;
+}
+.generate-text.data-v-53b419dc {
+		font-size: 32rpx;
+		color: #FFFFFF;
+		font-weight: 500;
+}

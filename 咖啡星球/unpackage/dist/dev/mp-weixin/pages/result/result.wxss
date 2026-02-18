@@ -1,0 +1,290 @@
+
+.page.data-v-b615976f {
+		width: 100%;
+		height: 100vh;
+		overflow: hidden;
+		background-color: #F5EFE0;
+		display: flex;
+		flex-direction: column;
+}
+
+	/* 自定义导航栏 */
+.custom-navbar.data-v-b615976f {
+		background-color: #F5EFE0;
+		flex-shrink: 0;
+}
+.navbar-content.data-v-b615976f {
+		display: flex;
+		align-items: center;
+		justify-content: flex-end;
+		padding: 0 32rpx;
+		height: 100%;
+}
+.navbar-title.data-v-b615976f {
+		font-size: 32rpx;
+		color: #6B4423;
+		font-weight: 500;
+		margin-right: 16rpx;
+}
+.navbar-icon.data-v-b615976f {
+		width: 60rpx;
+		height: 60rpx;
+		border-radius: 50%;
+		background-color: #B8956A;
+}
+
+	/* 页面内容 */
+.content.data-v-b615976f {
+		flex: 1;
+		overflow-y: auto;
+		padding: 40rpx 32rpx 80rpx;
+}
+
+	/* 结果卡片 */
+.result-card.data-v-b615976f {
+		position: relative;
+		width: 100%;
+		padding: 48rpx 32rpx;
+		background-color: #FFFFFF;
+		border: 8rpx solid #6B4423;
+		border-radius: 32rpx;
+		margin-bottom: 48rpx;
+		box-shadow: 0 8rpx 24rpx rgba(107, 68, 35, 0.15);
+}
+
+	/* 卡片头部 */
+.card-header.data-v-b615976f {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		margin-bottom: 32rpx;
+}
+.header-logo.data-v-b615976f {
+		display: flex;
+		align-items: center;
+		gap: 12rpx;
+}
+.logo-icon.data-v-b615976f {
+		width: 48rpx;
+		height: 48rpx;
+		border-radius: 50%;
+		background-color: #B8956A;
+}
+.header-title.data-v-b615976f {
+		flex: 1;
+		font-size: 28rpx;
+		color: #6B4423;
+		font-weight: 500;
+		margin-left: 12rpx;
+}
+.header-bean.data-v-b615976f {
+		width: 40rpx;
+		height: 52rpx;
+		background-color: #6B4423;
+		border-radius: 50%;
+}
+
+	/* 拍立得相框 */
+.polaroid-wrapper.data-v-b615976f {
+		margin-bottom: 32rpx;
+}
+.polaroid-frame.data-v-b615976f {
+		position: relative;
+		width: 100%;
+		height: 600rpx;
+		background: linear-gradient(135deg, #FFF8E7 0%, #F5EFE0 100%);
+		border: 6rpx solid #6B4423;
+		border-radius: 16rpx;
+		margin-bottom: 24rpx;
+		overflow: hidden;
+}
+
+	/* 装饰元素 */
+.frame-decoration.data-v-b615976f {
+		position: absolute;
+		width: 100%;
+		height: 100%;
+		z-index: 1;
+}
+.heart-deco.data-v-b615976f {
+		position: absolute;
+		width: 32rpx;
+		height: 32rpx;
+		background-color: #E85D75;
+		transform: rotate(45deg);
+}
+.heart-deco.left.data-v-b615976f {
+		top: 32rpx;
+		left: 32rpx;
+}
+.bean-deco.data-v-b615976f {
+		position: absolute;
+		width: 40rpx;
+		height: 52rpx;
+		background-color: #6B4423;
+		border-radius: 50%;
+}
+.bean-deco.left.data-v-b615976f {
+		bottom: 32rpx;
+		left: 32rpx;
+}
+.star-deco.data-v-b615976f {
+		position: absolute;
+		width: 32rpx;
+		height: 32rpx;
+		background-color: #E8B86D;
+		-webkit-clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+		        clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+.star-deco.right-top.data-v-b615976f {
+		top: 32rpx;
+		right: 32rpx;
+}
+.star-deco.right-bottom.data-v-b615976f {
+		bottom: 80rpx;
+		right: 48rpx;
+}
+
+	/* 主图 - 星座形象 */
+.zodiac-image.data-v-b615976f {
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		width: 400rpx;
+		height: 400rpx;
+		background: radial-gradient(circle, #FFFFFF, #F5DEB3);
+		border-radius: 50%;
+		z-index: 2;
+}
+
+	/* 底部装饰 */
+.frame-bottom-deco.data-v-b615976f {
+		position: absolute;
+		bottom: 32rpx;
+		right: 32rpx;
+		z-index: 3;
+}
+.coffee-cup.data-v-b615976f {
+		width: 60rpx;
+		height: 60rpx;
+		background-color: #B8956A;
+		border-radius: 8rpx;
+}
+
+	/* 互动按钮 */
+.interaction-buttons.data-v-b615976f {
+		display: flex;
+		gap: 32rpx;
+		padding: 0 16rpx;
+}
+.interact-btn.data-v-b615976f {
+		width: 48rpx;
+		height: 48rpx;
+		background-color: #E85D75;
+		border-radius: 50%;
+}
+.interact-btn.like.data-v-b615976f {
+		background-color: #E85D75;
+}
+.interact-btn.comment.data-v-b615976f {
+		background-color: #B8956A;
+		border-radius: 12rpx;
+}
+.interact-btn.share.data-v-b615976f {
+		background-color: #6B4423;
+}
+
+	/* 文字内容 */
+.text-content.data-v-b615976f {
+		padding: 0 16rpx;
+}
+.content-section.data-v-b615976f {
+		margin-bottom: 32rpx;
+}
+.section-title.data-v-b615976f {
+		font-size: 28rpx;
+		color: #B8956A;
+		font-weight: 500;
+		margin-bottom: 12rpx;
+}
+.section-text.data-v-b615976f {
+		font-size: 26rpx;
+		color: #6B4423;
+		line-height: 40rpx;
+}
+.divider.data-v-b615976f {
+		width: 100%;
+		height: 2rpx;
+		background-color: #E8D4B8;
+		margin: 24rpx 0;
+}
+
+	/* 卡片装饰 */
+.card-decoration.data-v-b615976f {
+		position: absolute;
+		bottom: 32rpx;
+		right: 32rpx;
+}
+.star-deco-bottom.data-v-b615976f {
+		width: 40rpx;
+		height: 40rpx;
+		background-color: #E8B86D;
+		-webkit-clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+		        clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+	/* 底部按钮组 */
+.bottom-buttons.data-v-b615976f {
+		display: flex;
+		gap: 24rpx;
+		margin-bottom: 24rpx;
+}
+.action-button.data-v-b615976f {
+		flex: 1;
+		height: 88rpx;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border-radius: 44rpx;
+		box-shadow: 0 4rpx 16rpx rgba(107, 68, 35, 0.15);
+}
+.action-button.secondary.data-v-b615976f {
+		background-color: #FFFFFF;
+		border: 4rpx solid #B8956A;
+}
+.button-icon.data-v-b615976f {
+		width: 40rpx;
+		height: 40rpx;
+		margin-right: 12rpx;
+		border-radius: 50%;
+}
+.button-icon.download.data-v-b615976f {
+		background-color: #B8956A;
+}
+.button-icon.share.data-v-b615976f {
+		background-color: #E8B86D;
+}
+.button-icon.coffee.data-v-b615976f {
+		background-color: #FFFFFF;
+}
+.button-text.data-v-b615976f {
+		font-size: 28rpx;
+		color: #6B4423;
+		font-weight: 500;
+}
+
+	/* 主按钮 */
+.primary-button.data-v-b615976f {
+		width: 100%;
+		height: 96rpx;
+		background-color: #B8956A;
+		border-radius: 48rpx;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		box-shadow: 0 8rpx 24rpx rgba(184, 149, 106, 0.3);
+}
+.primary-button .button-text.data-v-b615976f {
+		color: #FFFFFF;
+}
